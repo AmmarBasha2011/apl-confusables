@@ -1,20 +1,20 @@
 {
-  "name": "confusables",
-  "package": "confusables",
-  "version": "1.0.0",
-  "title": "مكتبة confusables — مكتبة confusables للغة APL للغة APL",
-  "description": "مكتبة confusables للغة APL. كلمات عربية للغة APL تلف حزمة confusables.",
-  "entry": "confusables_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "confusables"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "confusables"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-confusables"
+ "name": "confusables",
+ "package": "confusables",
+ "version": "1.0.0",
+ "title": "مكتبة confusables للغة APL",
+ "description": "مكتبة confusables للغة APL. كلمات عربية للغة APL تلف حزمة confusables.",
+ "entry": "confusables_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "confusables"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "confusables"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-confusables"
 }
