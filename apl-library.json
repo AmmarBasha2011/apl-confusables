@@ -3,7 +3,7 @@
  "package": "confusables",
  "version": "1.0.0",
  "title": "مكتبة confusables للغة APL",
- "description": "مكتبة confusables للغة APL. كلمات عربية للغة APL تلف حزمة confusables.",
+ "description": "كشف الحروف المتشابهة الملبِسة بأسماء عربية: الحروف المتشابهة، والتعبير النمطي، والتطبيع.",
  "entry": "confusables_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
